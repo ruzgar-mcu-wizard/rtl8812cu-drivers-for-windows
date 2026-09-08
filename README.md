@@ -229,4 +229,4 @@ E537F2E06E18E78C1850E4E5B9A8A5609B8E4AE5599A6A3338AE6ED3A9874F98
 ## Contact
 Questions, driver issues, or cursed Wi-Fi setups? Reach me at: **ruzgarefecelik67@gmail.com**
 
-Check my [YouTube channel](https://www.youtube.com/channel/UCh0Gprh0Ou6Ah2s-69SvjJQ) or [ROM Kasası](https://rom-kasasi.netlify.app/) for more cursed projects.
+Check my [YouTube channel](https://www.youtube.com/channel/UCh0Gprh0Ou6Ah2s-69SvjJQ) or [Custom ROM Vault](https://rom-kasasi.netlify.app/) for more cursed projects.
